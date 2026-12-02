@@ -13,12 +13,6 @@ A macOS menu bar app for the [open-source/Homebrew Tailscale installation](https
 
 The Mac App Store version of Tailscale includes a GUI, but the open-source CLI version (which [supports certain features](https://tailscale.com/kb/1065/macos-variants#comparison-table) like SSH hosting) does not. This app bridges that gap.
 
-## ⚠️ PLEASE NOTE
-
-This project is 99% vibe-coded. We let Claude Opus 4.5 write this utility (with supervision) while attending to other, more important work. Please audit the code before running.
-
-For those interested, total cost of the project was $55.79.
-
 ## ©️ Disclaimer and Acknowledgements
 
 "Tailscale" is a registered trademark of Tailscale Inc. This project is not
